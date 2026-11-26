@@ -17,7 +17,7 @@ Organisers
 General Co-Chair
 :::
 ::: {.name}
-Prof. Sandeep Shukla
+Sandeep Shukla
 :::
 ::: {.aff}
 IIIT Hyderabad
@@ -28,7 +28,7 @@ IIIT Hyderabad
 General Co-Chair
 :::
 ::: {.name}
-Prof. Sanjiva Prasad
+Sanjiva Prasad
 :::
 ::: {.aff}
 IIT Delhi
@@ -44,7 +44,7 @@ IIT Delhi
 Program Co-Chair
 :::
 ::: {.name}
-Prof. Mandayam Srivas
+Mandayam Srivas
 :::
 ::: {.aff}
 CMI Chennai
@@ -55,7 +55,7 @@ CMI Chennai
 Program Co-Chair
 :::
 ::: {.name}
-Prof. Ahmed Bouajjani
+Ahmed Bouajjani
 :::
 ::: {.aff}
 Université Paris Cité
@@ -73,7 +73,7 @@ are finalised.
 ::: {.people}
 ::: {.person}
 ::: {.name}
-Prof. Venkatesh Choppella
+Venkatesh Choppella
 :::
 ::: {.aff}
 IIIT Hyderabad
@@ -81,7 +81,7 @@ IIIT Hyderabad
 :::
 ::: {.person}
 ::: {.name}
-Prof. Raman Saxena
+Raman Saxena
 :::
 ::: {.aff}
 IIIT Hyderabad
@@ -89,7 +89,7 @@ IIIT Hyderabad
 :::
 ::: {.person}
 ::: {.name}
-Dr. Suryajith Chillara
+Suryajith Chillara
 :::
 ::: {.aff}
 IIIT Hyderabad
@@ -97,7 +97,7 @@ IIIT Hyderabad
 :::
 ::: {.person}
 ::: {.name}
-Dr. Abhishek Singh
+Abhishek Singh
 :::
 ::: {.aff}
 IIIT Hyderabad
@@ -105,7 +105,7 @@ IIIT Hyderabad
 :::
 ::: {.person}
 ::: {.name}
-Dr. Prabhjot Kaur
+Prabhjot Kaur
 :::
 ::: {.aff}
 IIIT Hyderabad
