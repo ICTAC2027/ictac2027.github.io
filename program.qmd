@@ -1,0 +1,53 @@
+---
+title: "Programme"
+pagetitle: "Programme · ICTAC 2027"
+---
+
+::: {.eyebrow}
+Programme
+:::
+
+The detailed programme for **ICTAC 2027** will be published here closer to the
+event. The week is structured as five days of theory at IIIT Hyderabad.
+
+::: {.sched}
+::: {.sched-row}
+::: {.when}
+7–8 Dec
+:::
+::: {.what}
+**Workshops and tutorials** <span>Satellite events before the main colloquium [TBA]</span>
+:::
+:::
+::: {.sched-row}
+::: {.when}
+9–11 Dec
+:::
+::: {.what}
+**Main colloquium** <span>Invited talks and paper sessions [TBA]</span>
+:::
+:::
+:::
+
+## Day-by-day
+
+| Day | Date | Focus |
+|---|---|---|
+| Day 1 | Tue 7 Dec 2027 | Workshops & tutorials [TBA] |
+| Day 2 | Wed 8 Dec 2027 | Workshops & tutorials · school / doctoral symposium [TBA] |
+| Day 3 | Thu 9 Dec 2027 | Main colloquium — invited talk & paper sessions [TBA] |
+| Day 4 | Fri 10 Dec 2027 | Main colloquium — invited talk & paper sessions [TBA] |
+| Day 5 | Sat 11 Dec 2027 | Main colloquium — paper sessions & closing [TBA] |
+
+: {tbl-colwidths="[18,27,55]"}
+
+::: {.callout-important appearance="simple"}
+The session grid, talk slots, and social programme are **TBA.** This
+structure is indicative and subject to change.
+:::
+
+## Related
+
+- [Invited speakers](speakers.qmd)
+- [Call for Papers](cfp.qmd)
+- [Important dates](dates.qmd)

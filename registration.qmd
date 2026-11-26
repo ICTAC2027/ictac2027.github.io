@@ -1,0 +1,66 @@
+---
+title: "Registration"
+pagetitle: "Registration · ICTAC 2027"
+---
+
+::: {.eyebrow}
+Registration
+:::
+
+Registration for **ICTAC 2027** will open closer to the event. Fees, the online
+registration portal, and payment details will be posted here. In keeping with
+ICTAC's mission, we plan to keep student rates low and to offer support for
+participants from developing countries.
+
+::: {.callout-important appearance="simple"}
+Registration is **not yet open**. The categories and fees below are indicative
+and will be confirmed with the full registration announcement.
+:::
+
+## Categories
+
+| Category | Fee |
+|---|---|
+| Regular | TBA |
+| Student | Reduced — TBA |
+| Developing-country participant | Supported — TBA |
+| Workshops / school | TBA |
+
+: {tbl-colwidths="[65,35]"}
+
+## What registration will include
+
+::: {.cards}
+::: {.card-ictac}
+#### Main colloquium
+Access to all invited talks and paper sessions, 9–11 December 2027.
+:::
+::: {.card-ictac}
+#### Workshops & tutorials
+Satellite events on 7–8 December 2027 [TBA].
+:::
+::: {.card-ictac}
+#### Materials & breaks
+Conference materials, refreshments and social events as announced.
+:::
+:::
+
+## Support for attendance
+
+::: {.banner}
+### In the spirit of ICTAC and UNU-IIST
+ICTAC was founded under UNU-IIST to support researchers from developing
+countries. We intend to offer **travel grants**, **reduced student rates**, and
+a **school / doctoral symposium** for early-career researchers. Application
+details will be posted here. *TBA.*
+:::
+
+## Visa invitation letters
+
+If you need a letter of invitation for your visa application, the organising
+committee will provide one — see [Travel](travel.qmd). India's e-Visa includes an
+e-Conference category.
+
+## Enquiries
+
+[ictac2027@iiit.ac.in](mailto:ictac2027@iiit.ac.in)

@@ -1,0 +1,88 @@
+---
+title: "ICTAC Through the Years"
+pagetitle: "History · ICTAC 2027"
+---
+
+::: {.eyebrow}
+¡Muchas gracias, Bariloche!
+:::
+
+# ICTAC returns to India {.unnumbered}
+
+With thanks to the ICTAC 2026 organisers for a wonderful colloquium, and to the
+ICTAC Steering Committee for entrusting IIIT Hyderabad with the next edition,
+the colloquium comes back to India in 2027 — fifteen years after Bangalore.
+
+## Selected milestones
+
+::: {.timeline}
+::: {.tl-item}
+::: {.yr}
+2004 · 1st
+:::
+::: {.place}
+**Guiyang, China**
+:::
+::: {.tag}
+The first ICTAC
+:::
+:::
+::: {.tl-item .highlight}
+::: {.yr}
+2012 · 9th
+:::
+::: {.place}
+**Bangalore, India**
+:::
+::: {.tag}
+ICTAC's previous visit to India
+:::
+:::
+::: {.tl-item}
+::: {.yr}
+2026 · 23rd
+:::
+::: {.place}
+**Bariloche, Argentina**
+:::
+::: {.tag}
+9–15 November 2026 · proceedings in Springer LNCS
+:::
+:::
+::: {.tl-item .highlight}
+::: {.yr}
+2027 · 24th
+:::
+::: {.place}
+**Hyderabad, India**
+:::
+::: {.tag}
+7–11 December 2027 · hosted by IIIT Hyderabad
+:::
+:::
+:::
+
+## ICTAC 2026 · Bariloche, Argentina
+
+The 23rd colloquium took place in **Bariloche, Argentina, from 9 to 15 November
+2026**, hosted by UNRN, Instituto Balseiro and UTN, with proceedings published
+in **Springer LNCS**.
+
+| Event | Dates |
+|---|---|
+| Postgraduate School | 9–10 November 2026 |
+| Conference | 11–13 November 2026 |
+| Industry Day | 14 November 2026 |
+| Workshops | 15 November 2026 |
+
+: {tbl-colwidths="[65,35]"}
+
+A satellite **Postgraduate School on Formal Methods for Building
+Mission-Critical Software** offered intensive courses for PhD students and young
+researchers, reflecting ICTAC's longstanding mission — founded under **UNU-IIST**
+— of connecting researchers across developing and industrial countries.
+
+::: {.callout-note appearance="simple"}
+Source: the [ICTAC 2026 website](https://ictac2026.github.io). A full list of
+past editions and their proceedings will be linked here.
+:::

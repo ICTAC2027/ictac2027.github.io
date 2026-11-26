@@ -1,0 +1,59 @@
+---
+title: "Important Dates"
+pagetitle: "Important Dates · ICTAC 2027"
+---
+
+::: {.eyebrow}
+Save the dates
+:::
+
+The ICTAC 2027 submission timeline will be published here once confirmed. The
+schedule below shows the structure of the week in Hyderabad; specific
+submission deadlines (abstract, full paper, notification, camera-ready) will be
+announced with the Call for Papers.
+
+## The week in Hyderabad
+
+::: {.sched}
+::: {.sched-row}
+::: {.when}
+7–8 Dec
+:::
+::: {.what}
+**Workshops and tutorials** <span>Satellite events before the main colloquium [TBA]</span>
+:::
+:::
+::: {.sched-row}
+::: {.when}
+9–11 Dec
+:::
+::: {.what}
+**Main colloquium** <span>Invited talks and paper sessions [TBA]</span>
+:::
+:::
+:::
+
+## Submission timeline
+
+| Milestone | Date |
+|---|---|
+| Abstract submission | TBA |
+| Full paper submission | TBA |
+| Author notification | TBA |
+| Camera-ready | TBA |
+| School / doctoral symposium | TBA |
+| Main colloquium | **9–11 December 2027** |
+| Workshops and tutorials | **7–8 December 2027** |
+
+: {tbl-colwidths="[60,40]"}
+
+::: {.callout-note appearance="simple"}
+All deadlines will be stated in Anywhere on Earth (AoE) time, following ICTAC
+convention. Subscribe for updates via the organisers once the Call for Papers
+is released.
+:::
+
+## Proceedings
+
+Accepted papers are expected to appear in **Springer LNCS**, as in previous
+ICTAC editions.

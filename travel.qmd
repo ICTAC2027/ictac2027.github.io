@@ -1,0 +1,54 @@
+---
+title: "Travel"
+pagetitle: "Travel · ICTAC 2027"
+---
+
+::: {.eyebrow}
+Travel
+:::
+
+# Getting here is easy {.unnumbered}
+
+Hyderabad's Rajiv Gandhi International Airport is well connected to the Gulf,
+Europe and Asia, and the IIIT Hyderabad campus in Gachibowli is a short drive
+from the city's technology corridor.
+
+::: {.cards}
+::: {.card-ictac}
+::: {.badge-num}
+1
+:::
+#### Well connected
+Direct flights to hubs in the Gulf, Europe and Asia. Delhi, Mumbai, Goa, Jaipur
+and Kerala are about two hours away by air.
+:::
+::: {.card-ictac}
+::: {.badge-num}
+2
+:::
+#### Simple visas
+India's e-Visa has an e-Conference category. The organisers will seek event
+clearance early and send invitation letters.
+:::
+::: {.card-ictac}
+::: {.badge-num}
+3
+:::
+#### Ideal weather
+December in Hyderabad is dry and sunny, around 15–29 °C.
+:::
+::: {.card-ictac}
+::: {.badge-num}
+4
+:::
+#### Comfortable stays
+Hotels for every budget near campus, and food for every diet.
+:::
+:::
+
+::: {.banner}
+### Visa invitation letters
+If you need a letter of invitation for your visa application, the organising
+committee will provide one. Contact details and a request form will be posted
+here closer to the event.
+:::

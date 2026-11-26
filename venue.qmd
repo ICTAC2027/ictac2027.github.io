@@ -1,0 +1,87 @@
+---
+title: "Venue"
+pagetitle: "Venue · ICTAC 2027"
+---
+
+::: {.eyebrow}
+Our host
+:::
+
+# IIIT Hyderabad {.unnumbered}
+
+*Research-led since 1998.* ICTAC 2027 is hosted on the **IIIT Hyderabad**
+campus in **Gachibowli, Hyderabad**, minutes from HITEC City.
+
+::: {.stats}
+::: {.stat}
+::: {.num}
+158
+:::
+::: {.lbl}
+faculty
+:::
+:::
+::: {.stat}
+::: {.num}
+29
+:::
+::: {.lbl}
+research centres
+:::
+:::
+::: {.stat}
+::: {.num}
+66
+:::
+::: {.lbl}
+acre campus
+:::
+:::
+::: {.stat}
+::: {.num}
+1998
+:::
+::: {.lbl}
+founded
+:::
+:::
+:::
+
+IIIT Hyderabad is a research-led institute with centres spanning the theory and
+practice of computing, including the **Software Engineering Research Centre
+(SERC)** and the **Centre for Security, Theory and Algorithmic Research
+(CSTAR)**. The green campus in Gachibowli sits at the heart of Hyderabad's
+technology corridor.
+
+## The Hyderabad advantage
+
+::: {.cards}
+::: {.card-ictac}
+#### Global technology
+Major R&D and engineering centres: Microsoft, Google, Amazon, Apple, Meta,
+Qualcomm, Intel, AMD, Nvidia, Micron, TCS, Infosys, etc.
+:::
+::: {.card-ictac}
+#### Knowledge hub
+Leading universities and research institutes: IIIT Hyderabad, IIT Hyderabad,
+TIFR Hyderabad, BITS Pilani Hyderabad, University of Hyderabad, ISB, etc.
+:::
+::: {.card-ictac .dark}
+#### Startups
+::: {.big}
+T-Hub
+:::
+One of India's largest startup incubators, set up by the Telangana government
+with IIIT Hyderabad, ISB and NALSAR.
+:::
+:::
+
+## The city
+
+::: {.eyebrow}
+About Hyderabad
+:::
+
+Hyderabad pairs a world-class technology corridor with more than four hundred
+years of history. For the city's history, geography, culture and transport, see
+the [Hyderabad page on Wikipedia](https://en.wikipedia.org/wiki/Hyderabad).

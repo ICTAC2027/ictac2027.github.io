@@ -1,0 +1,118 @@
+---
+title: "Committees"
+pagetitle: "Committees · ICTAC 2027"
+---
+
+::: {.eyebrow}
+Organisers
+:::
+
+# The team welcoming you {.unnumbered}
+
+## General Co-Chairs
+
+::: {.people}
+::: {.person}
+::: {.role}
+General Co-Chair
+:::
+::: {.name}
+Prof. Sandeep Shukla
+:::
+::: {.aff}
+IIIT Hyderabad
+:::
+:::
+::: {.person}
+::: {.role}
+General Co-Chair
+:::
+::: {.name}
+Prof. Sanjiva Prasad
+:::
+::: {.aff}
+IIT Delhi
+:::
+:::
+:::
+
+## Program Co-Chairs
+
+::: {.people}
+::: {.person}
+::: {.role}
+Program Co-Chair
+:::
+::: {.name}
+Prof. Mandayam Srivas
+:::
+::: {.aff}
+CMI Chennai
+:::
+:::
+::: {.person}
+::: {.role}
+Program Co-Chair
+:::
+::: {.name}
+Prof. Ahmed Bouajjani
+:::
+::: {.aff}
+Université Paris Cité
+:::
+:::
+:::
+
+::: {.callout-note appearance="simple"}
+The Programme Committee and Steering Committee listings will be added as they
+are finalised.
+:::
+
+## Local Organising Committee · IIIT Hyderabad
+
+::: {.people}
+::: {.person}
+::: {.name}
+Prof. Venkatesh Choppella
+:::
+::: {.aff}
+IIIT Hyderabad
+:::
+:::
+::: {.person}
+::: {.name}
+Prof. Raman Saxena
+:::
+::: {.aff}
+IIIT Hyderabad
+:::
+:::
+::: {.person}
+::: {.name}
+Dr. Suryajith Chillara
+:::
+::: {.aff}
+IIIT Hyderabad
+:::
+:::
+::: {.person}
+::: {.name}
+Dr. Abhishek Singh
+:::
+::: {.aff}
+IIIT Hyderabad
+:::
+:::
+::: {.person}
+::: {.name}
+Dr. Prabhjot Kaur
+:::
+::: {.aff}
+IIIT Hyderabad
+:::
+:::
+:::
+
+## Contact
+
+General enquiries: [ictac2027@iiit.ac.in](mailto:ictac2027@iiit.ac.in)

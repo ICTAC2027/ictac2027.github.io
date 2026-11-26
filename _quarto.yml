@@ -1,0 +1,73 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/
+
+website:
+  title: "ICTAC 2027"
+  description: "24th International Colloquium on Theoretical Aspects of Computing — Hyderabad, India, 7–11 December 2027, hosted by IIIT Hyderabad."
+  site-url: "https://ictac2027.github.io"
+  favicon: assets/favicon.png
+  open-graph: true
+  twitter-card: true
+  page-navigation: true
+  back-to-top-navigation: true
+  navbar:
+    background: "#f7f2e8"
+    foreground: "#1f2340"
+    logo: assets/iiit-tree.png
+    logo-alt: "IIIT Hyderabad"
+    title: "ICTAC 2027"
+    collapse-below: xl
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "About"
+        href: about.qmd
+      - text: "Call for Papers"
+        href: cfp.qmd
+      - text: "Important Dates"
+        href: dates.qmd
+      - text: "Registration"
+        href: registration.qmd
+      - text: "Speakers"
+        href: speakers.qmd
+      - text: "Programme"
+        href: program.qmd
+      - text: "Venue"
+        href: venue.qmd
+      - text: "Travel"
+        href: travel.qmd
+      - text: "Committees"
+        href: committees.qmd
+      - text: "History"
+        href: history.qmd
+    tools:
+      - icon: envelope
+        href: "mailto:ictac2027@iiit.ac.in"
+        text: Contact
+  page-footer:
+    background: primary
+    left: "ICTAC 2027 · 24th International Colloquium on Theoretical Aspects of Computing"
+    center: "7–11 December 2027 · IIIT Hyderabad · Hyderabad, India"
+    right: "Proceedings by Springer LNCS"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    code-copy: false
+    anchor-sections: true
+    smooth-scroll: true
+    grid:
+      body-width: 1120px
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Signika+Negative:wght@300..700&display=swap" rel="stylesheet">

@@ -1,0 +1,44 @@
+---
+title: "Invited Speakers"
+pagetitle: "Invited Speakers · ICTAC 2027"
+---
+
+::: {.eyebrow}
+Invited speakers
+:::
+
+The ICTAC 2027 invited speakers will be announced here as they are confirmed.
+The programme will feature keynote talks spanning the theoretical aspects of
+computing — from logic, semantics and verification to concurrency, security and
+emerging areas such as quantum computing and trustworthy AI.
+
+::: {.callout-important appearance="simple"}
+Invited speakers are **TBA.** Check back, or follow the organisers
+for updates.
+:::
+
+::: {.cards}
+::: {.card-ictac}
+#### Keynote speaker
+::: {.tbc}
+TBA
+:::
+Title and abstract to follow.
+:::
+::: {.card-ictac}
+#### Keynote speaker
+::: {.tbc}
+TBA
+:::
+Title and abstract to follow.
+:::
+::: {.card-ictac}
+#### Keynote speaker
+::: {.tbc}
+TBA
+:::
+Title and abstract to follow.
+:::
+:::
+
+See also the [programme](program.qmd) and the [Call for Papers](cfp.qmd).

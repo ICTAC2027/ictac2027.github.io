@@ -1,0 +1,79 @@
+---
+title: "About ICTAC 2027"
+pagetitle: "About · ICTAC 2027"
+---
+
+::: {.eyebrow}
+About the colloquium
+:::
+
+The **International Colloquium on Theoretical Aspects of Computing (ICTAC)**
+aims at bringing together researchers and practitioners from academia,
+industry, and government to present research and exchange ideas and experiences
+within theoretical aspects of computing through methods and tools for system
+development. ICTAC also aims to promote research cooperation between developing
+and industrial countries.
+
+**ICTAC 2027**, the 24th International Colloquium on Theoretical Aspects of
+Computing, will take place in **Hyderabad, India, from 7 to 11 December 2027**,
+hosted by **IIIT Hyderabad**.
+
+## Topics
+
+The conference concerns all aspects of theoretical computer science, including,
+but not limited to:
+
+::: {.cards}
+::: {.card-ictac}
+#### Languages & semantics
+Formal languages and automata · Semantics of programming languages ·
+Domain-specific languages · Program generation and transformation
+:::
+::: {.card-ictac}
+#### Logic & types
+Logic in computer science · Lambda calculus, type theory, and category theory ·
+Model checking and theorem-proving
+:::
+::: {.card-ictac}
+#### Concurrency & systems
+Theories of concurrency and mobility · Theories of distributed computing ·
+Models of objects and components · Coordination models
+:::
+::: {.card-ictac}
+#### Verification & analysis
+Software verification · Static analysis · Software testing ·
+Verification, analysis and control synthesis · Timed, hybrid and cyber-physical systems
+:::
+::: {.card-ictac}
+#### Security
+Security and privacy · Trustworthy AI
+:::
+::: {.card-ictac}
+#### Emerging areas
+Quantum computing · Machine learning algorithms · Applications and experiences
+:::
+:::
+
+## Proceedings
+
+As in previous editions, all accepted papers are expected to be published in
+**Springer's Lecture Notes in Computer Science (LNCS)** series.
+
+::: {.banner}
+### Open to everyone
+ICTAC was founded under **UNU-IIST** to support researchers from developing
+countries, and ICTAC 2027 will carry that mission forward. We plan to offer
+travel grants, reduced student registration, and a school / doctoral symposium
+with tutorials and mentoring for early-career researchers. *Details to be
+confirmed.*
+:::
+
+## A strong home for theory and formal methods
+
+India has a deep and active community in theory and formal methods. **FSTTCS**,
+India's flagship conference on Foundations of Software Technology and
+Theoretical Computer Science, has met every year since **1981**. Strong theory
+and formal-methods groups work at CMI, IMSc, TIFR, IISc, ISI, the IITs, IIITs,
+NITs and IISERs, alongside industry research at Microsoft Research India, TCS
+Research, and leading global technology, semiconductor and AI companies — and a
+large, growing community of students in logic, verification and algorithms.

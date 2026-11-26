@@ -1,0 +1,80 @@
+---
+title: "Call for Papers"
+pagetitle: "Call for Papers · ICTAC 2027"
+---
+
+::: {.eyebrow}
+Call for papers
+:::
+
+**ICTAC 2027**, the 24th International Colloquium on Theoretical Aspects of
+Computing, invites submissions presenting research on the theoretical aspects
+of computing, as well as the application of theory through methods and tools for
+system development. ICTAC also aims to promote research cooperation between
+researchers from developing and industrial countries.
+
+The colloquium takes place at **IIIT Hyderabad, Hyderabad, India, 7–11 December
+2027**.
+
+::: {.callout-important appearance="simple"}
+Submission deadlines, the submission site, and formatting instructions are being
+finalised and will be posted here with the full Call for Papers. The information
+below describes the expected scope and process.
+:::
+
+## Topics
+
+The conference concerns all aspects of theoretical computer science, including,
+but not limited to:
+
+::: {.cards}
+::: {.card-ictac}
+#### Languages & semantics
+Formal languages and automata · Semantics of programming languages ·
+Domain-specific languages · Program generation and transformation
+:::
+::: {.card-ictac}
+#### Logic & types
+Logic in computer science · Lambda calculus, type theory, and category theory ·
+Model checking and theorem-proving
+:::
+::: {.card-ictac}
+#### Concurrency & systems
+Theories of concurrency and mobility · Theories of distributed computing ·
+Models of objects and components · Coordination models
+:::
+::: {.card-ictac}
+#### Verification & analysis
+Software verification · Static analysis · Software testing ·
+Verification, analysis and control synthesis · Timed, hybrid and cyber-physical systems
+:::
+::: {.card-ictac}
+#### Security
+Security and privacy · Trustworthy AI
+:::
+::: {.card-ictac}
+#### Emerging areas
+Quantum computing · Machine learning algorithms · Applications and experiences
+:::
+:::
+
+## Submission
+
+Papers must describe original, previously unpublished work not simultaneously
+submitted elsewhere. Submissions are expected via EasyChair, in **Springer LNCS**
+format. Detailed length limits and categories (regular / short papers) will be
+announced with the full Call for Papers.
+
+## Proceedings
+
+As in previous editions, accepted papers are expected to be published in
+**Springer's Lecture Notes in Computer Science (LNCS)** series.
+
+## Key dates
+
+See [Important Dates](dates.qmd). Specific deadlines will be announced soon; all
+deadlines follow **Anywhere on Earth (AoE)** time.
+
+## Enquiries
+
+Questions about submissions: [ictac2027@iiit.ac.in](mailto:ictac2027@iiit.ac.in)

@@ -1,0 +1,121 @@
+---
+pagetitle: "ICTAC 2027 · Hyderabad, India"
+toc: false
+title-block-style: none
+---
+
+```{=html}
+<section class="hero" aria-labelledby="ictac-hero-title">
+  <div class="hero-content">
+    <img class="hero-host-logo" src="assets/iiit-logo.png" alt="International Institute of Information Technology Hyderabad" width="607" height="312">
+    <div class="hero-copy">
+      <p class="eyebrow">Welcome to India</p>
+      <h1 id="ictac-hero-title">ICTAC 2027</h1>
+      <p class="subtitle">24th International Colloquium on Theoretical Aspects of Computing</p>
+      <p class="coords">Hyderabad, India <span aria-hidden="true">·</span> 7–11 December 2027 <span aria-hidden="true">·</span> IIIT Hyderabad</p>
+    </div>
+  </div>
+  <img class="hero-skyline" src="assets/skyline.png" alt="" width="2408" height="596">
+</section>
+```
+
+::: {.home-actions}
+[Call for Papers](cfp.qmd){.btn-cta}
+[Important Dates](dates.qmd){.btn-secondary-ictac}
+:::
+
+ICTAC returns to India. The **International Colloquium on Theoretical Aspects
+of Computing (ICTAC)** brings together researchers and practitioners from
+academia, industry, and government to present research and exchange ideas on
+the theoretical aspects of computing, and to promote cooperation between
+researchers from developing and industrial countries. In 2027, the colloquium
+comes to **IIIT Hyderabad** for its 24th edition.
+
+::: {.stats}
+::: {.stat}
+::: {.num}
+24th
+:::
+::: {.lbl}
+edition of ICTAC
+:::
+:::
+::: {.stat}
+::: {.num}
+5
+:::
+::: {.lbl}
+days of theory
+:::
+:::
+::: {.stat}
+::: {.num}
+Dec 2027
+:::
+::: {.lbl}
+7–11 December
+:::
+:::
+::: {.stat}
+::: {.num}
+LNCS
+:::
+::: {.lbl}
+Springer proceedings
+:::
+:::
+:::
+
+## Save the dates
+
+Five days of theory in Hyderabad, on the IIIT Hyderabad campus in Gachibowli.
+The detailed programme will be announced closer to the event.
+
+::: {.sched}
+::: {.sched-row}
+::: {.when}
+7–8 Dec
+:::
+::: {.what}
+**Workshops and tutorials** <span>Satellite events before the main colloquium [TBA]</span>
+:::
+:::
+::: {.sched-row}
+::: {.when}
+9–11 Dec
+:::
+::: {.what}
+**Main colloquium** <span>Invited talks and paper sessions [TBA]</span>
+:::
+:::
+::: {.sched-row}
+::: {.when}
+LNCS
+:::
+::: {.what}
+**Proceedings** <span>Published in Springer's Lecture Notes in Computer Science series</span>
+:::
+:::
+:::
+
+::: {.banner}
+### In the spirit of ICTAC and UNU-IIST
+ICTAC was founded under UNU-IIST to support researchers from developing
+countries. ICTAC 2027 will carry that mission forward with **travel grants**,
+**reduced student rates**, and a **school / doctoral symposium** for
+early-career researchers. Details TBA.
+:::
+
+## Explore
+
+- [About the colloquium](about.qmd) — scope, topics, and the ICTAC mission
+- [Important dates](dates.qmd) — submission and notification timeline
+- [Venue](venue.qmd) — IIIT Hyderabad and the city of Hyderabad
+- [Travel](travel.qmd) — getting here, visas, and when to come
+- [Committees](committees.qmd) — the team organising ICTAC 2027
+- [History](history.qmd) — ICTAC through the years
+
+::: {.callout-note appearance="simple"}
+This site is under construction. Deadlines, speakers, registration, and the
+full programme will be published here as they are confirmed.
+:::

@@ -1,0 +1,331 @@
+/*-- scss:defaults --*/
+
+// ICTAC 2027 — palette drawn from the welcome deck
+$navy:    #1f2340;   // exact page 1 background
+$navy-2:  #2c3155;
+$cream:   #f7f2e8;   // exact page 1 heading / page 3 background
+$cream-2: #eee6d7;
+$teal:    #1e6f6a;   // exact page 2 background
+$gold:    #e08a1e;   // exact page 1 accent
+$gold-dark: #89500b; // accessible gold on light backgrounds
+$ink:     #1f2340;
+$muted:   #55596b;
+
+// Bootstrap / Quarto theme variables
+$primary:        $navy;
+$secondary:      $teal;
+$body-color:     $ink;
+$body-bg:        $cream;
+$link-color:     $teal;
+$link-hover-color: $gold-dark;
+
+$font-family-sans-serif: "Signika Negative", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-family-base: $font-family-sans-serif;
+$headings-font-family:   $font-family-sans-serif;
+$headings-font-weight:   600;
+$headings-color:         $navy;
+
+$navbar-bg:      $cream;
+$navbar-fg:      $navy;
+$navbar-hl:      $teal;
+$font-size-base: 1.0625rem;
+$line-height-base: 1.64;
+
+/*-- scss:rules --*/
+
+:root {
+  --ictac-navy: #{$navy};
+  --ictac-cream: #{$cream};
+  --ictac-teal: #{$teal};
+  --ictac-gold: #{$gold};
+}
+
+/* Signika Negative: a warmer humanist sans-serif across the site. */
+body {
+  letter-spacing: 0;
+  font-kerning: normal;
+}
+h1, h2, h3, h4 {
+  letter-spacing: -0.015em;
+  line-height: 1.16;
+  text-wrap: balance;
+}
+h1 { font-size: clamp(2.3rem, 4.2vw, 3.5rem); font-weight: 600; }
+h2 { font-size: clamp(1.8rem, 3vw, 2.45rem); font-weight: 600; margin-top: 2.15rem; }
+h3 { font-size: clamp(1.3rem, 2vw, 1.65rem); font-weight: 600; }
+h4 { font-size: 1.15rem; font-weight: 600; }
+main.content > p { max-width: 80ch; }
+main.content > p, main.content li { text-wrap: pretty; }
+#toc-title, #TOC, .nav-footer { font-family: $font-family-sans-serif; }
+#TOC { font-size: .9rem; }
+
+
+/* Light navigation: distinct from the navy welcome artwork. */
+#quarto-header .navbar {
+  background: $cream !important;
+  color: $navy;
+  border-bottom: 3px solid $gold;
+  font-family: $font-family-sans-serif;
+  --bs-navbar-color: #{$navy};
+  --bs-navbar-hover-color: #{$teal};
+  --bs-navbar-active-color: #{$teal};
+  --bs-navbar-brand-color: #{$navy};
+  --bs-navbar-brand-hover-color: #{$teal};
+  --bs-navbar-toggler-border-color: #{$teal};
+}
+#quarto-header .navbar-brand img, #quarto-header .navbar-logo {
+  filter: none;
+  height: 32px;
+  width: auto;
+  max-height: none;
+}
+#quarto-header .navbar-brand, #quarto-header .navbar-title {
+  font-family: $headings-font-family;
+  font-weight: 600;
+  font-size: 1.26rem;
+  letter-spacing: -.012em;
+  color: $navy !important;
+  white-space: nowrap;
+}
+#quarto-header .navbar .nav-link, #quarto-header .quarto-navbar-tools .quarto-navigation-tool,
+#quarto-header #quarto-search {
+  color: $navy !important;
+}
+#quarto-header .navbar .nav-link {
+  font-size: .94rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  padding-inline: .45rem;
+  text-underline-offset: .35em;
+  white-space: nowrap;
+}
+#quarto-header .navbar .nav-link:hover,
+#quarto-header .navbar .nav-link.active,
+#quarto-header .navbar .nav-link[aria-current="page"] {
+  color: $teal !important;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+#quarto-header .navbar-toggler { color: $navy; border-color: $teal; }
+#quarto-header .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%231f2340' stroke-linecap='round' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+#quarto-header a:focus-visible, #quarto-header button:focus-visible,
+.home-actions a:focus-visible { outline: 3px solid $teal; outline-offset: 3px; }
+@media (min-width: 1200px) {
+  #quarto-header .navbar-nav { flex-wrap: wrap; row-gap: .25rem; }
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: .19em;
+  font-size: .75rem;
+  font-weight: 600;
+  color: $teal;
+  margin-bottom: .4rem;
+}
+
+/* ---------- WELCOME HERO ---------- */
+/* Original PDF artwork is in-flow: no redrawing, stretching or text overlap. */
+.hero {
+  background: $navy;
+  color: $cream;
+  border-radius: 0;
+  margin: .25rem 0 0;
+  overflow: hidden;
+  width: 100%;
+}
+.hero-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(130px, 19%, 210px);
+  align-items: start;
+  gap: clamp(1rem, 3vw, 2rem);
+  padding: clamp(1.5rem, 4.5vw, 3.4rem) clamp(1.5rem, 4.5vw, 3.4rem) clamp(1rem, 3vw, 2rem);
+}
+.hero-copy { grid-column: 1; grid-row: 1; min-width: 0; }
+.hero-host-logo {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+  height: auto;
+  display: block;
+  justify-self: end;
+}
+.hero .eyebrow { color: $gold; font-size: clamp(.8rem, 1.5vw, 1rem); }
+.hero h1 {
+  color: $cream;
+  font-size: clamp(3rem, 7.2vw, 6.1rem);
+  line-height: 1.02;
+  margin: .35rem 0 1.2rem;
+  font-weight: 700;
+  letter-spacing: -.025em;
+  font-variant-numeric: lining-nums proportional-nums;
+  border: 0;
+  padding: 0;
+}
+.hero .subtitle {
+  color: #c9cbd9;
+  font-size: clamp(1rem, 1.7vw, 1.25rem);
+  font-weight: 400;
+  letter-spacing: -.015em;
+  line-height: 1.48;
+  text-wrap: pretty;
+  margin: 0 0 1rem;
+}
+.hero .coords {
+  font-family: $headings-font-family;
+  color: $gold;
+  font-size: clamp(1.1rem, 2.1vw, 1.6rem);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.4;
+  text-wrap: pretty;
+  margin: 0;
+}
+.hero-skyline {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+@media (max-width: 680px) {
+  .hero-content { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+  .hero-host-logo { grid-column: 1; grid-row: 1; width: min(44%, 155px); }
+  .hero-copy { grid-column: 1; grid-row: 2; }
+  .hero h1 { font-size: clamp(2.4rem, 10.2vw, 4.3rem); margin-bottom: 1rem; }
+}
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem;
+  margin: 1.1rem 0 2.1rem;
+}
+.home-actions p { margin: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
+.btn-cta, .btn-secondary-ictac {
+  display: inline-block;
+  font-weight: 600;
+  padding: .55rem 1.1rem;
+  border-radius: 4px;
+  text-decoration: none;
+  border: 1px solid $navy;
+}
+.btn-cta { background: $navy; color: $cream; }
+.btn-cta:hover { background: $teal; border-color: $teal; color: #fff; }
+.btn-secondary-ictac { background: transparent; color: $navy; }
+.btn-secondary-ictac:hover { color: $teal; border-color: $teal; }
+
+/* ---------- STAT STRIP ---------- */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin: 1.6rem 0 2.2rem;
+}
+.stat {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.3rem 1rem;
+  text-align: center;
+}
+.stat .num { font-family: $headings-font-family; font-size: clamp(1.8rem, 3.1vw, 2.65rem); font-weight: 600; letter-spacing: -.012em; color: $teal; line-height: 1; }
+.stat .lbl { color: $muted; font-size: 0.9rem; margin-top: 0.35rem; }
+
+/* ---------- CARD GRID ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.1rem;
+  margin: 1.4rem 0 2rem;
+}
+.card-ictac {
+  background: #fff;
+  border: 1px solid #ece7db;
+  border-radius: 14px;
+  padding: 1.3rem 1.3rem;
+  box-shadow: 0 1px 2px rgba(34,43,82,0.04);
+}
+.card-ictac.dark { background: $navy; border-color: $navy; color: $cream; }
+.card-ictac.dark h3, .card-ictac.dark h4 { color: $cream; }
+.card-ictac.dark .big { color: $gold; }
+.card-ictac h3, .card-ictac h4 { margin-top: 0; }
+.card-ictac .badge-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2rem; height: 2rem; border-radius: 999px;
+  background: $teal; color: #fff; font-weight: 600; font-size: 0.9rem;
+  margin-bottom: 0.6rem;
+}
+.card-ictac .big { font-family: $headings-font-family; font-size: 2.4rem; font-weight: 700; color: $navy; }
+
+/* ---------- SCHEDULE ROWS ---------- */
+.sched { margin: 1.2rem 0 2rem; }
+.sched-row {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 1rem;
+  align-items: start;
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.7rem;
+}
+.sched-row .when { font-family: $headings-font-family; font-weight: 700; color: $teal; font-size: 1.1rem; }
+.sched-row .what strong { display: block; color: $navy; }
+.sched-row .what span { color: $muted; font-size: 0.95rem; }
+
+/* ---------- TIMELINE (history) ---------- */
+.timeline { border-left: 2px dotted #c9cad6; margin: 1.5rem 0 2rem 0.5rem; padding-left: 1.6rem; }
+.tl-item { position: relative; margin-bottom: 1.4rem; }
+.tl-item::before {
+  content: ""; position: absolute; left: -1.95rem; top: 0.35rem;
+  width: 0.75rem; height: 0.75rem; border-radius: 999px;
+  background: #fff; border: 2px solid $teal;
+}
+.tl-item.highlight::before { background: $gold; border-color: $gold; }
+.tl-item .yr { font-family: $headings-font-family; font-weight: 700; color: $navy; font-size: 1.15rem; }
+.tl-item .place { color: $ink; }
+.tl-item .tag { color: $muted; font-size: 0.9rem; }
+
+/* ---------- CALLOUT BANNER ---------- */
+.banner {
+  background: $teal; color: $cream; border-radius: 14px;
+  padding: 1.6rem 1.8rem; margin: 1.8rem 0;
+}
+.banner h3 { color: #fff; margin-top: 0; }
+.banner a { color: $cream; text-decoration: underline; }
+
+/* Tables a touch warmer */
+table { font-size: 0.97rem; }
+thead th { color: $navy; border-bottom: 2px solid $gold !important; }
+
+/* People grid */
+.people { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px,1fr)); gap: 1rem; margin: 1rem 0 1.6rem; }
+.person { background: #fff; border-radius: 12px; padding: 1rem 1.1rem; }
+.person .name { font-weight: 600; color: $navy; }
+.person .aff { color: $muted; font-size: 0.92rem; }
+.person .role { color: $teal; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; margin-bottom: 0.3rem; }
+
+.tbc { color: $gold-dark; font-weight: 600; font-size: 0.82rem; letter-spacing: 0.05em; }
+
+@media (max-width: 480px) {
+  .sched-row { grid-template-columns: 1fr; gap: .25rem; }
+}
+
+
+/* Enforce the same text family after Bootstrap/Quarto theme defaults. */
+:root, [data-bs-theme] {
+  --bs-font-sans-serif: "Signika Negative", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bs-body-font-family: var(--bs-font-sans-serif);
+}
+html, body, #quarto-content, main.content, #quarto-document-content,
+#quarto-header, #quarto-margin-sidebar, #quarto-sidebar, #TOC,
+.nav-footer, .quarto-title-block, .quarto-title-meta, .page-navigation,
+.aa-Autocomplete, .aa-DetachedOverlay, .aa-Panel,
+button, input, select, textarea, .btn, .dropdown-menu, .popover, .tooltip {
+  font-family: var(--bs-font-sans-serif) !important;
+}
+main.content :is(p, li, ul, ol, dl, dt, dd, blockquote, table, th, td, caption,
+  figcaption, h1, h2, h3, h4, h5, h6, .callout, .card, .subtitle, .lead) {
+  font-family: var(--bs-font-sans-serif) !important;
+}
