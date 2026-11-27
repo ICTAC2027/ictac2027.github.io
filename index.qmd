@@ -99,14 +99,6 @@ LNCS
 :::
 :::
 
-::: {.banner}
-### In the spirit of ICTAC and UNU-IIST
-ICTAC was founded under UNU-IIST to support researchers from developing
-countries. ICTAC 2027 will carry that mission forward with **travel grants**,
-**reduced student rates**, and a **school / doctoral symposium** for
-early-career researchers. Details TBA.
-:::
-
 ## Explore
 
 - [About the colloquium](about.qmd) — scope, topics, and the ICTAC mission

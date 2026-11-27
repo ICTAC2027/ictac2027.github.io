@@ -7,111 +7,35 @@ pagetitle: "Committees · ICTAC 2027"
 Organisers
 :::
 
-# The team welcoming you {.unnumbered}
-
 ## General Co-Chairs
 
-::: {.people}
-::: {.person}
-::: {.role}
-General Co-Chair
-:::
-::: {.name}
-Sandeep Shukla
-:::
-::: {.aff}
-IIIT Hyderabad
-:::
-:::
-::: {.person}
-::: {.role}
-General Co-Chair
-:::
-::: {.name}
-Sanjiva Prasad
-:::
-::: {.aff}
-IIT Delhi
-:::
-:::
-:::
+- Sandeep Shukla – IIIT Hyderabad
+- Sanjiva Prasad – IIT Delhi
 
 ## Program Co-Chairs
 
-::: {.people}
-::: {.person}
-::: {.role}
-Program Co-Chair
-:::
-::: {.name}
-Mandayam Srivas
-:::
-::: {.aff}
-CMI Chennai
-:::
-:::
-::: {.person}
-::: {.role}
-Program Co-Chair
-:::
-::: {.name}
-Ahmed Bouajjani
-:::
-::: {.aff}
-Université Paris Cité
-:::
-:::
-:::
+- Mandayam Srivas – CMI Chennai
+- Ahmed Bouajjani – Université Paris Cité
+- Kuldeep Meel – Georgia Tech
 
-::: {.callout-note appearance="simple"}
-The Programme Committee and Steering Committee listings will be added as they
-are finalised.
-:::
+The Programme Committee listing will be added as it is finalised.
+
+## Steering Committee
+
+- Martin Leucker (Chair) – University of Lübeck, Germany
+- Zhiming Liu – Southwest University, China
+- Tobias Nipkow – Technische Universität München, Germany
+- Augusto Sampaio – Universidade Federal de Pernambuco, Brazil
+- Natarajan Shankar – SRI, USA
+- Tarmo Uustalu – Reykjavik University, Iceland
 
 ## Local Organising Committee · IIIT Hyderabad
 
-::: {.people}
-::: {.person}
-::: {.name}
-Venkatesh Choppella
-:::
-::: {.aff}
-IIIT Hyderabad
-:::
-:::
-::: {.person}
-::: {.name}
-Raman Saxena
-:::
-::: {.aff}
-IIIT Hyderabad
-:::
-:::
-::: {.person}
-::: {.name}
-Suryajith Chillara
-:::
-::: {.aff}
-IIIT Hyderabad
-:::
-:::
-::: {.person}
-::: {.name}
-Abhishek Singh
-:::
-::: {.aff}
-IIIT Hyderabad
-:::
-:::
-::: {.person}
-::: {.name}
-Prabhjot Kaur
-:::
-::: {.aff}
-IIIT Hyderabad
-:::
-:::
-:::
+- Venkatesh Choppella – IIIT Hyderabad
+- Raman Saxena – IIIT Hyderabad
+- Suryajith Chillara – IIIT Hyderabad
+- Abhishek Singh – IIIT Hyderabad
+- Prabhjot Kaur – IIIT Hyderabad
 
 ## Contact
 
