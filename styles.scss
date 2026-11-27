@@ -329,3 +329,14 @@ main.content :is(p, li, ul, ol, dl, dt, dd, blockquote, table, th, td, caption,
   figcaption, h1, h2, h3, h4, h5, h6, .callout, .card, .subtitle, .lead) {
   font-family: var(--bs-font-sans-serif) !important;
 }
+
+/* Docked (fixed) left sidebar navigation */
+#quarto-sidebar.sidebar {
+  background: $cream;
+  border-right: 1px solid rgba($navy, .12);
+  font-family: $font-family-sans-serif;
+}
+#quarto-sidebar .sidebar-title, #quarto-sidebar .sidebar-title a { color: $navy; font-weight: 700; }
+#quarto-sidebar .sidebar-item a, #quarto-sidebar .sidebar-link { color: $navy; font-weight: 500; }
+#quarto-sidebar .sidebar-item a:hover, #quarto-sidebar .sidebar-link.active,
+#quarto-sidebar .sidebar-item a.active { color: $teal; }

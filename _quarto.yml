@@ -13,14 +13,16 @@ website:
   twitter-card: true
   page-navigation: true
   back-to-top-navigation: true
-  navbar:
-    background: "#f7f2e8"
-    foreground: "#1f2340"
+  sidebar:
+    style: docked
     logo: assets/iiit-tree.png
     logo-alt: "IIIT Hyderabad"
     title: "ICTAC 2027"
-    collapse-below: xl
-    left:
+    background: "#f7f2e8"
+    foreground: "#1f2340"
+    collapse-level: 1
+    search: false
+    contents:
       - text: "Home"
         href: index.qmd
       - text: "About"
@@ -43,10 +45,9 @@ website:
         href: committees.qmd
       - text: "History"
         href: history.qmd
-    tools:
-      - icon: envelope
+      - text: "Contact"
         href: "mailto:ictac2027@iiit.ac.in"
-        text: Contact
+        icon: envelope
   page-footer:
     background: primary
     left: "ICTAC 2027 · 24th International Colloquium on Theoretical Aspects of Computing"

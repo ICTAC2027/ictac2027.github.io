@@ -22,6 +22,7 @@ title-block-style: none
 ::: {.home-actions}
 [Call for Papers](cfp.qmd){.btn-cta}
 [Important Dates](dates.qmd){.btn-secondary-ictac}
+[Committees](committees.qmd){.btn-secondary-ictac}
 :::
 
 ICTAC returns to India. The **International Colloquium on Theoretical Aspects
